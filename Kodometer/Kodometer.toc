@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Kodometer
+## Notes: A small speedometer: % speed, yards per second, minute or hour, in five looks, with a Plainsrunning bar for tauren.
+## Version: 0.3.0
+## Author: NatAvo
+## IconTexture: Interface\Icons\Ability_Mount_Kodo_01
+## Category-enUS: Interface Enhancements
+## SavedVariables: KodometerDB
+## SavedVariablesPerCharacter: KodometerCharDB
+## OptionalDeps: Titan
+
+Styles.lua
+Kodometer.lua
